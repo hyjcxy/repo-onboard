@@ -1,8 +1,16 @@
 # repo-onboard
 
-Generate a practical `ONBOARDING.md` for any repository.
+Generate a practical `ONBOARDING.md` for any repository in seconds.
 
-`repo-onboard` scans the files that usually explain how a project works, then turns them into a starter guide for new contributors. It is designed to be small, predictable, and easy to run in any repo.
+New contributors should not have to reverse-engineer setup commands, environment variables, and project layout from scattered files.
+
+`repo-onboard` scans the files that usually explain how a project works, then turns them into a starter guide for new contributors. It is small, predictable, and dependency-free.
+
+```bash
+npx repo-onboard
+```
+
+> Note: the package is not published to npm yet. Until then, use `node src/cli.js`.
 
 ## Features
 
@@ -13,6 +21,34 @@ Generate a practical `ONBOARDING.md` for any repository.
 - Writes `ONBOARDING.md` by default
 - Supports dry-run output for review before writing
 - Uses only built-in Node.js APIs
+
+## Example Output
+
+```md
+# sample-app Onboarding
+
+## Project Snapshot
+
+- Repository: `/work/sample-app`
+- Detected type: Node.js, Docker
+- README note: sample-app
+
+## Quick Start
+
+1. Install dependencies with `npm install`.
+2. Copy `.env.example` to `.env` if the file exists.
+3. Run the development or test command listed below.
+
+## Common Commands
+
+- `dev`: `vite`
+- `test`: `node --test`
+
+## Environment Variables
+
+- `PORT`
+- `API_KEY`
+```
 
 ## Quick Start
 
@@ -78,6 +114,10 @@ tests/
 - Add deeper README and docs summarization
 - Add `--check` mode for CI
 - Add optional AI summaries behind an explicit flag
+
+## Why This Exists
+
+Most repositories already contain onboarding clues, but they are spread across `README.md`, `package.json`, `.env.example`, Docker files, and build config. `repo-onboard` turns those clues into one useful document that can be committed, reviewed, and improved over time.
 
 ## License
 
