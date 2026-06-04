@@ -1,0 +1,23 @@
+{
+  "name": "repo-onboard",
+  "version": "0.1.0",
+  "description": "Generate a practical ONBOARDING.md for any repository.",
+  "type": "module",
+  "bin": {
+    "repo-onboard": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/cli.js"
+  },
+  "keywords": [
+    "onboarding",
+    "cli",
+    "developer-tools",
+    "documentation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
